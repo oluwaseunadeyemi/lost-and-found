@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Found Item</title>
+  <link rel="stylesheet" href="/src/report-style.css">
+</head>
+<body>
+  <div class="report-container">
+    <h1>Report Found Item</h1>
+    <form id="foundForm">
+      <input type="text" id="foundName" placeholder="Item Name" required>
+      <textarea id="foundDescription" placeholder="Item Description" required></textarea>
+      <input type="text" id="foundLocation" placeholder="Found Location" required>
+      <input type="file" id="foundImage" accept="image/*" required>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+  <script type="module" src="/src/report-found.js"></script>
+</body>
+</html>

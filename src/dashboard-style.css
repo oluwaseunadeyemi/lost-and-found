@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #E0E0E0;
+    color: #333;
+  }
+  
+  .dashboard {
+    display: flex;
+    height: 100vh;
+  }
+  
+  /* Sidebar */
+  .sidebar {
+    width: 220px;
+    background: #555b6d;
+    color: white;
+    padding: 20px;
+  }
+  
+  .sidebar h2 {
+    margin-bottom: 30px;
+  }
+  
+  .sidebar nav a {
+    display: block;
+    padding: 10px 0;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+    border-left: 4px solid transparent;
+    transition: 0.3s;
+  }
+  
+  .sidebar nav a:hover,
+  .sidebar nav a.active {
+    background-color: #334155;
+    border-left: 4px solid #3b82f6;
+  }
+  
+  /* Main section */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Top Navbar */
+  .navbar {
+    background: #fff;
+    padding: 15px 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+  }
+  
+  /* Main Content */
+  .content {
+    padding: 30px;
+    overflow-y: auto;
+  }
+  
+  .welcome-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+  
+  .card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  .dashboard-grid a{
+    text-decoration: none;
+    color: black;
+  }
+  .report-section {
+    margin: 2rem auto;
+    max-width: 600px;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f9f9f9;
+  }
+  
+  .report-section h2 {
+    margin-bottom: 1rem;
+    color: #333;
+  }
+  
+  .report-section form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .report-section input,
+  .report-section textarea {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .report-section button {
+    padding: 0.8rem;
+    background-color: #005eff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .report-section button:hover {
+    background-color: #003bb3;
+  }
+  

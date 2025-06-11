@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/src/dashboard-style.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Lost & Found</h2>
+      <nav>
+        <a href="#" class="active">Dashboard</a>
+        <a href="report-lost.html">Report Lost Item</a>
+        <a href="report-found.html">Report Found Item</a>
+        <a href="#">Profile</a>
+        <a id="logout-btn" href="#">Logout</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main">
+      <!-- Top Navbar -->
+      <header class="navbar">
+        <span id="user-name">Welcome, User</span>
+      </header>
+
+      <!-- Main Sections -->
+      <main class="content">
+        <section class="welcome-box">
+          <h1 id="welcome-msg">Welcome!</h1>
+          <p>This is your dashboard. You can manage your reports and profile here.</p>
+        </section>
+
+        <section class="dashboard-grid">
+          <a href="view-lost.html" class="card">Lost Items Summary</a>
+          <a href="view-found.html" class="card">Found Items Summary</a>
+          <div class="card">Recent Activity</div>
+          <div class="card">Profile Info</div>
+        </section>
+      </main>
+    </div>
+  </div>
+  
+  
+
+  
+
+  <script type="module" src="/src/dashboard.js"></script>
+</body>
+</html>
