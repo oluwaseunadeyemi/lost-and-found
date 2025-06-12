@@ -1,30 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/src/listing.css" />
-    <title>Lost & Found Listings</title>
-  </head>
-  <body>
-    <div class="report-container">
-      <h1>Welcome to the Lost & Found Platform</h1>
-      <div class="button-group">
-        <button id="lostBtn">Lost Items</button>
-        <button id="foundBtn">Found Items</button>
-      </div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="/src/listing.css" />
+  <title>Lost & Found Listing</title>
+</head>
+<body>
+  <div class="report-container">
+    <h1>Lost & Found</h1>
+    <input type="text" id="searchInput" placeholder="Search by name, description, or location..." />
+    <div class="buttons">
+      <button id="lostBtn">Lost Items</button>
+      <button id="foundBtn">Found Items</button>
     </div>
+  </div>
 
-    <div id="lostSection" class="listing-section">
-      <h2>Lost Items</h2>
-      <div id="lostItems"></div>
-    </div>
+  <div id="lostSection" class="listing-section">
+    <h2>Lost Items</h2>
+    <div id="lostItems"></div>
+  </div>
 
-    <div id="foundSection" class="listing-section" style="display: none;">
-      <h2>Found Items</h2>
-      <div id="foundItems"></div>
-    </div>
+  <div id="foundSection" class="listing-section" style="display: none;">
+    <h2>Found Items</h2>
+    <div id="foundItems"></div>
+  </div>
 
-    <script type="module" src="/src/listing.js"></script>
-  </body>
+  <script type="module" src="/src/listing.js"></script>
+</body>
 </html>

@@ -1,41 +1,86 @@
-.listing-section {
-    max-width: 800px;
-    margin: 2rem auto;
-  }
-  .listing-section h2 {
-    text-align: center;
-    margin-bottom: 1rem;
-  }
-  .item-card {
-    background: #fff;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    padding: 1rem;
-    margin-bottom: 1rem;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-  }
-  .item-card img {
-    max-width: 100%;
-    border-radius: 10px;
-  }
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
 
-  .button-group {
-    text-align: center;
-    margin: 1rem 0;
-  }
-  
-  .button-group button {
-    padding: 0.5rem 1rem;
-    margin: 0 0.5rem;
-    background-color: #007bff;
-    border: none;
-    border-radius: 5px;
-    color: white;
-    cursor: pointer;
-    font-weight: bold;
-  }
-  
-  .button-group button:hover {
-    background-color: #0056b3;
-  }
-  
+.report-container {
+  text-align: center;
+  padding: 20px;
+  background-color: #003366;
+  color: white;
+}
+
+.report-container h1 {
+  margin-bottom: 10px;
+}
+
+#searchInput {
+  padding: 10px;
+  width: 80%;
+  max-width: 500px;
+  margin: 10px auto 20px;
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.buttons {
+  margin: 10px 0;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: #0055aa;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.buttons button:hover {
+  background-color: #0077cc;
+}
+
+.listing-section {
+  padding: 20px;
+}
+
+.listing-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#lostItems, #foundItems {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.item-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.item-card:hover {
+  transform: translateY(-5px);
+}
+
+.item-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-top: 10px;
+}
